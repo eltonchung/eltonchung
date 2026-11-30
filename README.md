@@ -45,17 +45,19 @@ A native iOS exploration game built around walking, photography, and travel jour
 
 ### [雀山奇譚｜Taiwan Mahjong](https://github.com/eltonchung/TaiwanMahjong-Showcase)
 
-`iOS` `Swift` `SwiftUI` `Game Development` · **產品展示 / Product showcase**
+`iOS` `Swift` `SwiftUI` `XCTest` `Xcode Cloud` · **TestFlight 外部測試 / External beta**
 
-單機台灣十六張麻將，結合賽事內技能成長、有不同打法的 AI 牌友，以及由玩家決定結果的突發事件。從牌桌操作到牌譜回顧，探索傳統玩法與遊戲系統設計的結合。
+我把台灣十六張麻將做成兩種單機玩法。牌局對戰讓玩家先在教學桌練吃碰，再和三位 AI 開桌選技能。六章劇情冒險則把牌局和 44 張分鏡串起來，離開後能接回同一句對白或同一手牌。為了讓 iPhone Duo 切換姿態時也能繼續操作，我用介面測試驗證摺疊前後的手牌、技能選擇和事件按鈕。
 
-A single-player Taiwanese 16-tile mahjong game with tournament-based skill progression, AI opponents with distinct play styles, and events shaped by player decisions. It combines familiar table play with new strategic choices and replay review.
+I built two modes for Taiwanese 16-tile mahjong. Players can learn at a guided table and play matches against three AI opponents, or follow a six-chapter story told through 44 illustrated panels. Players can resume mid-hand or mid-dialogue. On the iPhone Duo simulator, I tested folding and unfolding the table while a skill or event choice was still open.
 
-[![雀山奇譚牌桌與三打追色進度：App 固定展示情境 / Taiwan Mahjong table and event progress using an in-app demonstration scenario](https://raw.githubusercontent.com/eltonchung/TaiwanMahjong-Showcase/main/media/table-bounty.png)](https://github.com/eltonchung/TaiwanMahjong-Showcase)
+2026-12-01 · TestFlight 1.0 (30000003) · 352 項 App 整合測試、100 項介面操作測試通過。 / 352 app integration tests and 100 UI tests passed.
 
-*實際 App 介面，使用示範玩家與牌局資料；不是實際玩家戰績。 / Actual app UI with demonstration players and game data, not real player results.*
+[![第三章與田中練牌的分鏡 / A conversation with Tanaka in chapter three](https://raw.githubusercontent.com/eltonchung/TaiwanMahjong-Showcase/main/media/story-chapter-three.jpg)](https://github.com/eltonchung/TaiwanMahjong-Showcase/blob/main/GALLERY.md)
 
-[作品與玩法 / Explore](https://github.com/eltonchung/TaiwanMahjong-Showcase) · [畫面與影片 / Gallery](https://github.com/eltonchung/TaiwanMahjong-Showcase/blob/main/GALLERY.md) · [技術架構 / Architecture](https://github.com/eltonchung/TaiwanMahjong-Showcase/blob/main/ARCHITECTURE.md)
+*iPhone 17 Pro 模擬器實際畫面，修訂 20261201.202。 / Captured on the iPhone 17 Pro simulator, revision 20261201.202.*
+
+[作品與玩法 / Explore](https://github.com/eltonchung/TaiwanMahjong-Showcase) · [畫面與影片 / Gallery](https://github.com/eltonchung/TaiwanMahjong-Showcase/blob/main/GALLERY.md) · [技術架構 / Architecture](https://github.com/eltonchung/TaiwanMahjong-Showcase/blob/main/ARCHITECTURE.md) · [本版驗證 / Testing](https://github.com/eltonchung/TaiwanMahjong-Showcase/blob/main/QUALITY.md)
 
 ---
 
