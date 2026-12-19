@@ -45,7 +45,9 @@ A native iOS exploration game built around walking, photography, and travel jour
 
 ### [雀山奇譚｜Taiwan Mahjong](https://github.com/eltonchung/TaiwanMahjong-Showcase)
 
-`iOS` `Swift` `SwiftUI` `XCTest` `Xcode Cloud` · **免費遊玩 · 台灣 App Store 已送審 / Free to play · Submitted for review in Taiwan**
+`iOS` `Swift` `SwiftUI` `XCTest` `Xcode Cloud` · **[台灣 App Store 下載連結 / App Store Taiwan](https://apps.apple.com/tw/app/id6828071751)**
+
+審查中，核准上架後即可免費下載。 / In review. Free to download in Taiwan once approved and released.
 
 我把台灣十六張麻將做成兩種單機玩法。牌局對戰讓玩家先在教學桌練吃碰，再和三位 AI 開桌選技能。六章劇情冒險則把牌局和 44 張分鏡串起來，離開後能接回同一句對白或同一手牌。為了讓 iPhone Duo 切換姿態時也能繼續操作，我用介面測試驗證摺疊前後的手牌、技能選擇和事件按鈕。
 
