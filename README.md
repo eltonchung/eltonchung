@@ -47,15 +47,15 @@ A native iOS exploration game built around walking, photography, and travel jour
 
 `iOS` `Swift` `SwiftUI` `XCTest` `Xcode Cloud` · **[台灣 App Store 下載連結 / App Store Taiwan](https://apps.apple.com/tw/app/id6828071751)**
 
-審查中，核准上架後即可免費下載。 / In review. Free to download in Taiwan once approved and released.
+台灣首發，核准上架後即可免費下載。 / Free to download in Taiwan once approved and released.
 
 我把台灣十六張麻將做成兩種單機玩法。牌局對戰讓玩家先在教學桌練吃碰，再和三位 AI 開桌選技能。六章劇情冒險則把牌局和 44 張分鏡串起來，離開後能接回同一句對白或同一手牌。為了讓 iPhone Duo 切換姿態時也能繼續操作，我用介面測試驗證摺疊前後的手牌、技能選擇和事件按鈕。
 
 I built two modes for Taiwanese 16-tile mahjong. Players can learn at a guided table and play matches against three AI opponents, or follow a six-chapter story told through 44 illustrated panels. Players can resume mid-hand or mid-dialogue. On the iPhone Duo simulator, I tested folding and unfolding the table while a skill or event choice was still open.
 
-2026-12-19 · 1.0 (30000004) · 透過 Xcode Cloud 封存並送審。180 項 Swift 測試、32 項腳本測試與 352 項 App 整合測試通過。前一版外部測試另完成 100 項介面操作測試。
+2026-12-19 · 1.0 · 修訂 204。我把「三打追色」的出牌進度與比賽分數分開保存，讓玩家能從中斷的那一手繼續挑戰。換牌可先看再決定，分數只用於比賽排名與戰報。180 項 Swift 測試、32 項腳本測試與 353 項 iOS 整合測試通過，涵蓋舊存檔升級與重複操作。
 
-I submitted version 1.0 for the Taiwan App Store after 180 Swift tests, 32 script tests and 352 iOS integration tests passed. The preceding TestFlight build also passed 100 UI tests. The game works offline and has no ads or in-app purchases.
+I separated the three-discard suit challenge from match scoring so players can resume a challenge mid-hand. They can also preview both tiles before deciding on a free exchange. All 565 automated tests passed, including checks for older saves and repeated actions. The game works offline with no ads or in-app purchases.
 
 [![第三章與田中練牌的分鏡 / A conversation with Tanaka in chapter three](https://raw.githubusercontent.com/eltonchung/TaiwanMahjong-Showcase/main/media/story-chapter-three.jpg)](https://github.com/eltonchung/TaiwanMahjong-Showcase/blob/main/GALLERY.md)
 
